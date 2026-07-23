@@ -1,0 +1,23 @@
+[
+  "altitude_km",
+  "relative_velocity",
+  "min_distance_km",
+  "altitude_shell",
+  "otdm_pct",
+  "congestion_score",
+  "inclination_a",
+  "inclination_b",
+  "eccentricity_a",
+  "eccentricity_b",
+  "mean_motion_a",
+  "mean_motion_b",
+  "altitude_a",
+  "altitude_b",
+  "cell_count_a",
+  "cell_count_b",
+  "inclination_diff",
+  "eccentricity_diff",
+  "mean_motion_diff",
+  "inclination_band_encoded",
+  "orbital_regime_encoded"
+]

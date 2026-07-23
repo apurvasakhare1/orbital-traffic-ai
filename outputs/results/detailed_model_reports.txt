@@ -1,0 +1,146 @@
+==================================================
+Random Forest
+==================================================
+
+Model Parameters
+--------------------
+RandomForestClassifier(class_weight='balanced', n_estimators=200, n_jobs=-1,
+                       random_state=42)
+
+Classification Report
+--------------------
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      1289
+           1       1.00      1.00      1.00       358
+           2       1.00      1.00      1.00        17
+
+    accuracy                           1.00      1664
+   macro avg       1.00      1.00      1.00      1664
+weighted avg       1.00      1.00      1.00      1664
+
+
+Confusion Matrix
+--------------------
+[[1289    0    0]
+ [   1  357    0]
+ [   0    0   17]]
+
+ROC AUC : 1.0000
+Balanced Accuracy : 0.9991
+CV Mean F1 : 1.0000
+CV Std F1 : 0.0000
+
+==================================================
+XGBoost
+==================================================
+
+Model Parameters
+--------------------
+XGBClassifier(base_score=None, booster=None, callbacks=None,
+              colsample_bylevel=None, colsample_bynode=None,
+              colsample_bytree=None, device=None, early_stopping_rounds=None,
+              enable_categorical=True, eval_metric='mlogloss',
+              feature_types=None, feature_weights=None, gamma=None,
+              grow_policy=None, importance_type=None,
+              interaction_constraints=None, learning_rate=None, max_bin=None,
+              max_cat_threshold=None, max_cat_to_onehot=None,
+              max_delta_step=None, max_depth=None, max_leaves=None,
+              min_child_weight=None, missing=nan, monotone_constraints=None,
+              multi_strategy=None, n_estimators=200, n_jobs=None,
+              num_parallel_tree=None, ...)
+
+Classification Report
+--------------------
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      1289
+           1       0.99      0.99      0.99       358
+           2       1.00      1.00      1.00        17
+
+    accuracy                           1.00      1664
+   macro avg       1.00      1.00      1.00      1664
+weighted avg       1.00      1.00      1.00      1664
+
+
+Confusion Matrix
+--------------------
+[[1287    2    0]
+ [   3  355    0]
+ [   0    0   17]]
+
+ROC AUC : 1.0000
+Balanced Accuracy : 0.9967
+CV Mean F1 : 0.9990
+CV Std F1 : 0.0006
+
+==================================================
+Logistic Regression
+==================================================
+
+Model Parameters
+--------------------
+Pipeline(steps=[('scaler', StandardScaler()),
+                ('model',
+                 LogisticRegression(class_weight='balanced', max_iter=5000,
+                                    random_state=42))])
+
+Classification Report
+--------------------
+              precision    recall  f1-score   support
+
+           0       1.00      0.99      0.99      1289
+           1       0.95      0.97      0.96       358
+           2       0.65      1.00      0.79        17
+
+    accuracy                           0.98      1664
+   macro avg       0.87      0.98      0.91      1664
+weighted avg       0.98      0.98      0.98      1664
+
+
+Confusion Matrix
+--------------------
+[[1272   17    0]
+ [   3  346    9]
+ [   0    0   17]]
+
+ROC AUC : 0.9994
+Balanced Accuracy : 0.9844
+CV Mean F1 : 0.9871
+CV Std F1 : 0.0015
+
+==================================================
+SVM
+==================================================
+
+Model Parameters
+--------------------
+Pipeline(steps=[('scaler', StandardScaler()),
+                ('model',
+                 SVC(class_weight='balanced', probability=True,
+                     random_state=42))])
+
+Classification Report
+--------------------
+              precision    recall  f1-score   support
+
+           0       1.00      0.97      0.98      1289
+           1       0.89      0.95      0.92       358
+           2       0.57      1.00      0.72        17
+
+    accuracy                           0.96      1664
+   macro avg       0.82      0.97      0.87      1664
+weighted avg       0.97      0.96      0.96      1664
+
+
+Confusion Matrix
+--------------------
+[[1246   43    0]
+ [   5  340   13]
+ [   0    0   17]]
+
+ROC AUC : 0.9985
+Balanced Accuracy : 0.9721
+CV Mean F1 : 0.9725
+CV Std F1 : 0.0039
+

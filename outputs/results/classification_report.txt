@@ -1,0 +1,146 @@
+===============================================================================
+CLASSIFICATION REPORT - AI-BASED ORBITAL TRAFFIC INTELLIGENCE
+Satellite Collision Risk Prediction System
+===============================================================================
+
+Best Model: Random Forest
+Overall Accuracy: 99.94%
+Overall F1 Score: 99.94%
+Balanced Accuracy: 97.06%
+ROC AUC: 1.00
+Cross-Validation Mean F1: 0.9974 (±0.0009)
+
+===============================================================================
+RANDOM FOREST CLASSIFICATION REPORT
+===============================================================================
+
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      1591
+           1       1.00      0.94      0.97        17
+
+    accuracy                           1.00      1608
+   macro avg       1.00      0.97      0.98      1608
+weighted avg       1.00      1.00      1.00      1608
+
+Confusion Matrix:
+[[1591    0]
+ [   1   16]]
+
+Model: RandomForestClassifier(class_weight='balanced', n_estimators=200, n_jobs=-1, random_state=42)
+
+===============================================================================
+XGBOOST CLASSIFICATION REPORT
+===============================================================================
+
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      1591
+           1       1.00      0.88      0.94        17
+
+    accuracy                           1.00      1608
+   macro avg       1.00      0.94      0.97      1608
+weighted avg       1.00      1.00      1.00      1608
+
+Confusion Matrix:
+[[1591    0]
+ [   2   15]]
+
+Model: XGBClassifier(n_estimators=200, random_state=42, eval_metric='mlogloss')
+
+===============================================================================
+LOGISTIC REGRESSION CLASSIFICATION REPORT
+===============================================================================
+
+              precision    recall  f1-score   support
+
+           0       1.00      0.98      0.99      1591
+           1       0.39      0.94      0.55        17
+           2       0.00      0.00      0.00         0
+
+    accuracy                           0.98      1608
+   macro avg       0.46      0.64      0.51      1608
+weighted avg       0.99      0.98      0.99      1608
+
+Confusion Matrix:
+[[1566   25    0]
+ [   0   16    1]
+ [   0    0    0]]
+
+Model: Pipeline(steps=[('scaler', StandardScaler()),
+                ('model', LogisticRegression(class_weight='balanced', max_iter=5000, random_state=42))])
+
+===============================================================================
+SUPPORT VECTOR MACHINE CLASSIFICATION REPORT
+===============================================================================
+
+              precision    recall  f1-score   support
+
+           0       1.00      0.98      0.99      1591
+           1       0.38      0.88      0.53        17
+           2       0.00      0.00      0.00         0
+
+    accuracy                           0.98      1608
+   macro avg       0.46      0.62      0.51      1608
+weighted avg       0.99      0.98      0.99      1608
+
+Confusion Matrix:
+[[1566   25    0]
+ [   0   15    2]
+ [   0    0    0]]
+
+Model: Pipeline(steps=[('scaler', StandardScaler()),
+                ('model', SVC(class_weight='balanced', probability=True, random_state=42))])
+
+===============================================================================
+MODEL COMPARISON SUMMARY
+===============================================================================
+
+Model                Accuracy    Precision   Recall      F1 Score    Balanced Acc    ROC AUC
+-------------------  ----------  ----------  ----------  ----------  --------------  --------
+Random Forest         0.9994      0.9994      0.9994      0.9994      0.9706          1.0000
+XGBoost               0.9988      0.9988      0.9988      0.9987      0.9412          1.0000
+Logistic Regression   0.9838      0.9936      0.9838      0.9874      0.9627          0.9977
+SVM                   0.9832      0.9934      0.9832      0.9872      0.9333          1.0000
+
+===============================================================================
+DATASET INFORMATION
+===============================================================================
+
+Total Samples: 8,037 conjunction events
+Training Samples: 6,429 (80%)
+Test Samples: 1,608 (20%)
+Features: 22 engineered features
+Target Classes: 3 (Low=0, Medium=1, High=2)
+Class Imbalance Handling: SMOTE (with class_weight fallback)
+
+===============================================================================
+FEATURE COLUMNS
+===============================================================================
+
+1. altitude_km
+2. relative_velocity
+3. min_distance_km
+4. altitude_shell
+5. inclination_band_encoded
+6. orbital_regime_encoded
+7. otdm_pct
+8. congestion_score
+9. inclination_a
+10. inclination_b
+11. eccentricity_a
+12. eccentricity_b
+13. mean_motion_a
+14. mean_motion_b
+15. altitude_a
+16. altitude_b
+17. cell_count_a
+18. cell_count_b
+19. inclination_diff
+20. eccentricity_diff
+21. mean_motion_diff
+22. target
+
+===============================================================================
+END OF REPORT
+===============================================================================

@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1 Score,Balanced Accuracy,ROC AUC,Cross Validation F1,Cross Validation Std,Selection Score
+Random Forest,99.94,99.94,99.94,99.94,99.91,100.0,100.0,0.0,0.9996
+XGBoost,99.7,99.7,99.7,99.7,99.67,100.0,99.9,0.0006,0.9979
+Logistic Regression,98.26,98.46,98.26,98.32,98.44,99.94,98.71,0.0015,0.9254
+SVM,96.33,96.83,96.33,96.48,97.21,99.85,97.25,0.0039,0.8924

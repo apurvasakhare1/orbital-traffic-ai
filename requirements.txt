@@ -12,3 +12,5 @@ python-dotenv
 apscheduler
 joblib
 matplotlib
+xgboost
+imbalanced-learn

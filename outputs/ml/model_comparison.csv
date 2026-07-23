@@ -1,0 +1,43 @@
+model,accuracy,precision,recall,f1_score,balanced_accuracy,roc_auc,cv_mean_f1,cv_std_f1,confusion_matrix,classification_report,model_instance
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,"[[1591    0]
+ [   0   17]]","              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      1591
+           1       1.00      1.00      1.00        17
+
+    accuracy                           1.00      1608
+   macro avg       1.00      1.00      1.00      1608
+weighted avg       1.00      1.00      1.00      1608
+","RandomForestClassifier(n_estimators=300, n_jobs=-1, random_state=42)"
+Gradient Boosting,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,"[[1591    0]
+ [   0   17]]","              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      1591
+           1       1.00      1.00      1.00        17
+
+    accuracy                           1.00      1608
+   macro avg       1.00      1.00      1.00      1608
+weighted avg       1.00      1.00      1.00      1608
+",GradientBoostingClassifier(random_state=42)
+Decision Tree,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,"[[1591    0]
+ [   0   17]]","              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      1591
+           1       1.00      1.00      1.00        17
+
+    accuracy                           1.00      1608
+   macro avg       1.00      1.00      1.00      1608
+weighted avg       1.00      1.00      1.00      1608
+",DecisionTreeClassifier(random_state=42)
+Logistic Regression,0.9894,0.9947,0.9894,0.9913,0.9656,0.9989,0.9758,0.0016,"[[1575   16    0]
+ [   0   16    1]
+ [   0    0    0]]","              precision    recall  f1-score   support
+
+           0       1.00      0.99      0.99      1591
+           1       0.50      0.94      0.65        17
+           2       0.00      0.00      0.00         0
+
+    accuracy                           0.99      1608
+   macro avg       0.50      0.64      0.55      1608
+weighted avg       0.99      0.99      0.99      1608
+","LogisticRegression(max_iter=5000, random_state=42)"
