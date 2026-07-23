@@ -71,7 +71,6 @@ The project consists of six stages.
 Outputs
 
 - active_20260605.json
-- active_20260607.json
 
 ---
 
